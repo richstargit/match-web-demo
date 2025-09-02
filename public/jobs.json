@@ -1,0 +1,101 @@
+{
+    "jobs": [
+        {
+            "skills": [
+                "Python",
+                "SQL",
+                "Node.js",
+                "MySQL",
+                "PostgreSQL",
+                "Docker",
+                "Kubernetes",
+                "CI/CD",
+                "Microservices"
+            ],
+            "qualifications": [
+                "Bachelor’s degree in Computer Science, Information Technology, or related field",
+                "2+ years of experience in backend development with Node.js or Python",
+                "Proficiency in database design and query optimization (SQL/NoSQL)",
+                "Experience with Git and version control workflows",
+                "Knowledge of software development lifecycle (SDLC)"
+            ],
+            "name": "Backend Developer"
+        },
+        {
+            "skills": [
+                "Java",
+                "Go",
+                "React",
+                "Kubernetes",
+                "CI/CD",
+                "Teamwork"
+            ],
+            "qualifications": [
+                "Bachelor's Degree / Master's Degree (IT, Computer Engineering, Computer Science, MBA, Economics, or related fields)",
+                "2-5 years’ experience in system analyst, and/or development",
+                "Experience in intrading business especially in structure note, single block trade",
+                "Ability to work under pressure and tight timelines"
+            ],
+            "name": "System Analyst / Full Stack Developer"
+        },
+        {
+            "skills": [
+                "JavaScript",
+                "SQL",
+                "HTML5",
+                "CSS3",
+                "React",
+                "Next.js",
+                "Testing",
+                "Data Engineering",
+                "MySQL",
+                "PostgreSQL",
+                "Docker",
+                "Microservices",
+                "AWS",
+                "Optimization"
+            ],
+            "qualifications": [
+                "1-6 years of experience (Intermediate)",
+                "7-10 years of experience (Senior)",
+                "Experience with Agile / Scrum Methodologies",
+                "Open-minded to comments/suggestions",
+                "Can-do and will-do attitude",
+                "Ability to work in a rapidly changing environment",
+                "Willingness to learn new things and solve new problems"
+            ],
+            "name": "Back-end / Full Stack Developer (Golang)"
+        },
+        {
+            "skills": [
+                "Python",
+                "TypeScript",
+                "Java",
+                "React",
+                "Node.js",
+                "Spring Boot",
+                "MLOps",
+                "Microservices",
+                "Cloud",
+                "Teamwork"
+            ],
+            "qualifications": [
+                "Minimum of 2 years experience as a full stack developer",
+                "Programming Proficiency in modern languages (e.g. Java, Typescript/Javascript)",
+                "Familiarity with modern application frameworks (e.g. Spring Boot, Node.js, ReactJS)",
+                "Frontend components using the ReactJS Framework (Typescript, Redux and JavaScript ES6+)",
+                "Practical capabilities in product requirements elicitation, logical architecture design, domain modelling and API design",
+                "Understanding of distributed application architectures using microservices",
+                "Experience covering the entire project lifecycle from inception to operations",
+                "Results-driven mindset",
+                "Positive attitude",
+                "Experience with Cloud architecture, preferably Azure",
+                "Knowledge of how to implement DevOps and SRE",
+                "Deep knowledge of agile delivery and frameworks such as SAFE",
+                "Familiarity of the cloud product technology ecosystem and integrations on multiple CSPs (e.g. Azure, Huawei, AWS and GCP)",
+                "Experience in this role in both technology consulting and product organizations"
+            ],
+            "name": "Full Stack Developer"
+        }
+    ]
+}
